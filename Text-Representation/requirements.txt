@@ -3,4 +3,5 @@ gensim>=4.3
 numpy
 pandas
 matplotlib
+adjustText
 jupyter
