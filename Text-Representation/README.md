@@ -29,6 +29,10 @@ https://colab.research.google.com/github/ahmad-fathan/Text-Analytics/blob/main/T
 
 Di Colab, jalankan sel dari atas ke bawah. Sel pertama memasang `gensim` dan `adjustText` (untuk merapikan label pada scatter plot), yang belum tersedia di Colab. Data SmSA diunduh otomatis, sehingga tidak ada berkas yang perlu diunggah.
 
+## Tugas
+
+Tugas praktik untuk materi ini ada di folder [`Assignment`](Assignment/): ringkasan tugas di `Assignment/README.md` dan notebook awal `Assignment/tugas_word_embeddings.ipynb` (bisa dibuka langsung di Google Colab).
+
 ## Data
 
 Bagian 1 sampai 3 memakai empat kalimat contoh yang ditulis di dalam notebook. Bagian 4 melatih Word2Vec pada data latih SmSA (11.000 ulasan dan komentar berbahasa Indonesia). Berkas ini diunduh otomatis saat notebook dijalankan dan disimpan di folder `data/` (tidak ikut disimpan di repositori):

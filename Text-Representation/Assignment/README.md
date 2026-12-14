@@ -1,6 +1,6 @@
 # Tugas: Word Embeddings untuk Ulasan Berbahasa Indonesia
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ahmad-fathan/Text-Analytics/blob/main/Assignment-Word-Embeddings/tugas_word_embeddings.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ahmad-fathan/Text-Analytics/blob/main/Text-Representation/Assignment/tugas_word_embeddings.ipynb)
 
 Tugas praktik untuk materi word embeddings, mata kuliah Text Analytics. Tingkat kesulitan: mudah. Semua kode sudah disediakan di notebook; tugas Anda adalah menjalankannya, membaca hasilnya, dan menjelaskan apa yang Anda lihat.
 
