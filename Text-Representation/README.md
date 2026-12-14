@@ -11,7 +11,7 @@ Notebook praktik untuk materi representasi teks (feature engineering), mata kuli
 1. Contoh korpus dan tokenisasi
 2. Bag-of-Words: kosakata, matriks dokumen-term, sparsity, dokumen baru, n-gram
 3. TF-IDF: rumus, perhitungan manual, `TfidfVectorizer` (IDF yang dihaluskan dan normalisasi L2), kata dengan bobot tertinggi
-4. Word2Vec: pelatihan skip-gram pada ulasan SmSA, vektor kata, kata yang berdekatan, kata di luar kosakata, vektor dokumen dari rata-rata vektor kata
+4. Word2Vec: pelatihan skip-gram pada ulasan SmSA, vektor kata, kata yang berdekatan, peta kata (scatter plot hasil PCA), kata di luar kosakata, vektor dokumen dari rata-rata vektor kata
 5. Perbandingan ketiga representasi: ukuran matriks, proporsi nol, dan cosine similarity antardokumen
 6. Ringkasan
 
@@ -27,7 +27,7 @@ jupyter notebook text_representation.ipynb
 Untuk membuka notebook di Google Colab, klik tombol **Open in Colab** di atas, atau buka tautan berikut:
 https://colab.research.google.com/github/ahmad-fathan/Text-Analytics/blob/main/Text-Representation/text_representation.ipynb
 
-Di Colab, jalankan sel dari atas ke bawah. Sel pertama memasang `gensim`, yang belum tersedia di Colab. Data SmSA diunduh otomatis, sehingga tidak ada berkas yang perlu diunggah.
+Di Colab, jalankan sel dari atas ke bawah. Sel pertama memasang `gensim` dan `adjustText` (untuk merapikan label pada scatter plot), yang belum tersedia di Colab. Data SmSA diunduh otomatis, sehingga tidak ada berkas yang perlu diunggah.
 
 ## Data
 
