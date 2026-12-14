@@ -1,5 +1,7 @@
 # Text Representation
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ahmad-fathan/Text-Analytics/blob/main/Text-Representation/text_representation.ipynb)
+
 Notebook praktik untuk materi representasi teks (feature engineering), mata kuliah Text Analytics.
 
 ## Isi
@@ -22,7 +24,10 @@ pip install -r requirements.txt
 jupyter notebook text_representation.ipynb
 ```
 
-Notebook juga dapat dibuka langsung di Google Colab. Sel pertama memasang `gensim`, yang belum tersedia di Colab.
+Untuk membuka notebook di Google Colab, klik tombol **Open in Colab** di atas, atau buka tautan berikut:
+https://colab.research.google.com/github/ahmad-fathan/Text-Analytics/blob/main/Text-Representation/text_representation.ipynb
+
+Di Colab, jalankan sel dari atas ke bawah. Sel pertama memasang `gensim`, yang belum tersedia di Colab. Data SmSA diunduh otomatis, sehingga tidak ada berkas yang perlu diunggah.
 
 ## Data
 
