@@ -6,27 +6,27 @@ Notebook praktik untuk materi klasifikasi teks, mata kuliah Text Analytics.
 
 ## Isi
 
-Di notebook ini kita melatih tiga model untuk menebak sentimen sebuah teks: positif, netral, atau negatif. Ketiganya memakai fitur yang sama, yaitu TF-IDF, jadi kalau hasilnya berbeda, itu karena modelnya, bukan karena datanya.
+Notebook ini melatih tiga model untuk menentukan sentimen sebuah teks: positif, netral, atau negatif. Ketiga model memakai fitur yang sama, yaitu TF-IDF, sehingga perbedaan hasilnya berasal dari model, bukan dari data.
 
-Urutannya seperti ini:
+Langkah-langkahnya sebagai berikut:
 
 1. Memuat data SmSA
-2. Melihat sekilas bagaimana TF-IDF mengubah kalimat menjadi angka
+2. Melihat cara TF-IDF mengubah kalimat menjadi angka
 3. Melatih Logistic Regression, SVM, dan Naive Bayes, lalu mengevaluasi masing-masing dengan akurasi, classification report, dan confusion matrix
-4. Membandingkan ketiganya
+4. Membandingkan ketiga model
 5. Melihat kata-kata yang paling memengaruhi keputusan model
-6. Membaca contoh teks yang salah ditebak
+6. Membaca contoh teks yang salah diprediksi
 7. Mencoba kalimat buatan sendiri
 
-Di bagian akhir ada tiga latihan singkat, lengkap dengan perkiraan hasilnya supaya Anda bisa mengecek sendiri.
+Di bagian akhir terdapat tiga latihan singkat beserta perkiraan hasilnya, sehingga Anda dapat memeriksa jawaban sendiri.
 
-Sedikit bocoran: SVM paling bagus di data ini. Naive Bayes akurasinya masih lumayan, tapi hampir tidak pernah menjawab "netral". Kenapa bisa begitu? Jawabannya ada di notebook.
+Pada data ini, SVM memberikan hasil terbaik. Naive Bayes masih memperoleh akurasi yang cukup baik, tetapi hampir tidak pernah memprediksi kelas netral. Penyebabnya dibahas di dalam notebook.
 
 ## Cara menjalankan
 
-Cara paling mudah: klik tombol **Open in Colab** di atas, lalu jalankan sel dari atas ke bawah. Semua library yang dibutuhkan sudah ada di Colab, dan data SmSA akan diunduh otomatis. Tidak ada berkas yang perlu diunggah.
+Cara termudah adalah mengklik tombol **Open in Colab** di atas, lalu menjalankan sel dari atas ke bawah. Semua library yang dibutuhkan sudah tersedia di Colab, dan data SmSA diunduh secara otomatis, sehingga tidak ada berkas yang perlu diunggah.
 
-Kalau ingin menjalankannya di komputer sendiri:
+Untuk menjalankannya di komputer sendiri:
 
 ```bash
 pip install -r requirements.txt
@@ -35,8 +35,8 @@ jupyter notebook text_classification.ipynb
 
 ## Data
 
-SmSA dari IndoNLU berisi ulasan dan komentar berbahasa Indonesia. Pembuatnya sudah membagi data ini menjadi 11.000 data latih dan 500 data uji.
+SmSA dari IndoNLU berisi ulasan dan komentar berbahasa Indonesia. Data ini sudah dibagi oleh pembuatnya menjadi 11.000 data latih dan 500 data uji.
 
 - SmSA: https://github.com/IndoNLP/indonlu
 
-Output yang tersimpan di notebook dihasilkan dengan scikit-learn 1.9.1. Kalau Anda memakai versi lain, angkanya bisa sedikit berbeda.
+Output yang tersimpan di notebook dihasilkan dengan scikit-learn 1.9.1. Angka yang diperoleh dapat sedikit berbeda jika menggunakan versi lain.
