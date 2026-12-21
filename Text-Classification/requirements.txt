@@ -3,3 +3,6 @@ numpy
 pandas
 matplotlib
 jupyter
+transformers
+accelerate
+torch
