@@ -39,4 +39,9 @@ Bagian 1 sampai 3 memakai empat kalimat contoh yang ditulis di dalam notebook. B
 
 - SmSA: https://github.com/IndoNLP/indonlu
 
+Jika ingin membuka atau mengunduh datanya sendiri, gunakan tautan file berikut. Tautan foldernya tidak bisa dibuka (muncul 404), karena alamat `raw.githubusercontent.com` hanya bisa menampilkan file.
+
+- Data latih: https://raw.githubusercontent.com/IndoNLP/indonlu/master/dataset/smsa_doc-sentiment-prosa/train_preprocess.tsv
+- Data uji: https://raw.githubusercontent.com/IndoNLP/indonlu/master/dataset/smsa_doc-sentiment-prosa/test_preprocess.tsv
+
 Keluaran yang tersimpan di notebook dihasilkan dengan gensim 4.4.0 dan scikit-learn 1.9.1. Angka Word2Vec dapat sedikit berbeda pada versi atau mesin lain.
