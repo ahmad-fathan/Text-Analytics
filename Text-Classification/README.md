@@ -39,4 +39,9 @@ SmSA dari IndoNLU berisi ulasan dan komentar berbahasa Indonesia. Data ini sudah
 
 - SmSA: https://github.com/IndoNLP/indonlu
 
+Jika ingin membuka atau mengunduh datanya sendiri, gunakan tautan file berikut. Tautan foldernya tidak bisa dibuka (muncul 404), karena alamat `raw.githubusercontent.com` hanya bisa menampilkan file.
+
+- Data latih: https://raw.githubusercontent.com/IndoNLP/indonlu/master/dataset/smsa_doc-sentiment-prosa/train_preprocess.tsv
+- Data uji: https://raw.githubusercontent.com/IndoNLP/indonlu/master/dataset/smsa_doc-sentiment-prosa/test_preprocess.tsv
+
 Output yang tersimpan di notebook dihasilkan dengan scikit-learn 1.9.1. Angka yang diperoleh dapat sedikit berbeda jika menggunakan versi lain.
