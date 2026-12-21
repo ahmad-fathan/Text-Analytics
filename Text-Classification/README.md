@@ -22,6 +22,14 @@ Di bagian akhir terdapat tiga latihan singkat beserta perkiraan hasilnya, sehing
 
 Pada data ini, SVM memberikan hasil terbaik. Naive Bayes masih memperoleh akurasi yang cukup baik, tetapi hampir tidak pernah memprediksi kelas netral. Penyebabnya dibahas di dalam notebook.
 
+## Notebook LLM: zero-shot dan few-shot
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ahmad-fathan/Text-Analytics/blob/main/Text-Classification/llm_zero_few_shot.ipynb)
+
+`llm_zero_few_shot.ipynb` memakai LLM untuk menentukan sentimen tanpa melatih model. Ada dua cara yang dicoba: zero-shot (hanya instruksi) dan few-shot (instruksi ditambah beberapa contoh berlabel). Keduanya diuji pada 60 teks dari data uji SmSA dengan akurasi dan classification report, sama seperti model pada notebook pertama.
+
+Model yang dipakai adalah Qwen2.5-1.5B-Instruct dari Hugging Face. Model ini gratis dan tidak memerlukan API key. Sebelum menjalankan notebook di Colab, pilih **Runtime > Change runtime type > T4 GPU** agar prosesnya tidak terlalu lama. Saat pertama kali dijalankan, model berukuran sekitar 3 GB akan diunduh terlebih dahulu.
+
 ## Cara menjalankan
 
 Cara termudah adalah mengklik tombol **Open in Colab** di atas, lalu menjalankan sel dari atas ke bawah. Semua library yang dibutuhkan sudah tersedia di Colab, dan data SmSA diunduh secara otomatis, sehingga tidak ada berkas yang perlu diunggah.
